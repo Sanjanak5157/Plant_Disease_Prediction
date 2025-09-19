@@ -1,0 +1,16 @@
+# Ignore dataset folders
+train/
+valid/
+
+# Ignore model files
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/

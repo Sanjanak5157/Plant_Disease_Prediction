@@ -1,6 +1,5 @@
 # Ignore dataset folders
-train/
-valid/
+
 
 # Ignore model files
 *.h5
